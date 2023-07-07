@@ -14,5 +14,7 @@ There is literally nothing to choose from when the plugin is modified to point t
 ## The `compile.js` Script is Broken
 ![image](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/9d596714-2fb9-47c7-b33d-3a502a05347b)
 How in the freezing hot-dogs am I supposed to create a font WITHOUT that compiler script? Well, I don't think it would easy at all without it. I tried copying modified Java block/item models without the textures in place of the original models in `characters.json`, and failed, as you can see with the image up above. As for now, we'll have to wait until Mr. Howell responds to [the issue that I opened](https://github.com/ewanhowell5195/MinecraftTitleGenerator/issues/77) on the repository with the script in it.
+### Not-so-good Update
+I've been waiting for 5 hours straight. Maybe they're asleep because they live in a different part of the planet, and thus, with different timezones. Its currently 7:53PM for me, and my timezone is about -5:00 from UTC (in other words, subtract 5 hours from UTC time). And if my math is correct, its around 12:53AM in UTC time.
 
 As for now, this is the end of this journal.
