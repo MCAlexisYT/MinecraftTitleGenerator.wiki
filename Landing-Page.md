@@ -11,4 +11,8 @@ There is literally nothing to choose from when the plugin is modified to point t
 ### Choose an Overlay
 ![image](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/b0a060c3-7abc-4623-84a7-9d1f6081d64d)
 
+## The `compile.js` Script is Broken
+![image](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/9d596714-2fb9-47c7-b33d-3a502a05347b)
+How in the freezing hot-dogs am I supposed to create a font WITHOUT that compiler script? Well, I don't think it would easy at all without it. I tried copying modified Java block/item models without the textures in place of the original models in `characters.json`, and failed, as you can see with the image up above. As for now, we'll have to wait until Mr. Howell responds to [the issue that I opened](https://github.com/ewanhowell5195/MinecraftTitleGenerator/issues/77) on the repository with the script in it.
+
 As for now, this is the end of this journal.
