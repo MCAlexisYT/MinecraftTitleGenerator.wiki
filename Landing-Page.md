@@ -23,4 +23,7 @@ I went on the Discord server and contacted Ewan about the problem, tried what th
 ### The wall of text that broke the ceiling
 I sent the video linked above to Ewan, and they rightfully pointed out the mistake that I made in which I installed it to my user folder and not the `scripts` folder. Then I did just that and ran the compiler script, and after it said `Compressing images...`, I received a wall of text that could fit multiple 1366x768 monitors and then some. [Video 2](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/91bba075-f649-43fb-80b7-6373da568f0e)
 
+## Can't Even Use a Local Drive
+I thought to myself "Maybe modifying the plugin point to a local drive would help speed up testing?". So I did, and the results were... strange. Not only would the "generate text" button not work, it also broke the close button (as in "it doesn't work anymore"). 
+
 As for now, this is the end of this journal.
