@@ -21,6 +21,6 @@ I've been waiting for 5 hours straight. Maybe they're asleep because they live i
 I went on the Discord server and contacted Ewan about the problem, tried what they suggested only to be met with roadblock after roadblock. Here's one of them: [Video](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/36adbeec-1f5b-4fe6-873a-be1f0886606c)
 
 ### The wall of text that broke the ceiling
-I sent the video linked above to Ewan, and rightfully pointed out the mistake that I made in which I installed it to my user folder and not the `scripts` folder. Then I did just that and ran the compiler script, and after it said `Compressing images...`, I received a wall of text that could fit multiple 1366x768 monitors and then some. [Video 2](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/91bba075-f649-43fb-80b7-6373da568f0e)
+I sent the video linked above to Ewan, and they rightfully pointed out the mistake that I made in which I installed it to my user folder and not the `scripts` folder. Then I did just that and ran the compiler script, and after it said `Compressing images...`, I received a wall of text that could fit multiple 1366x768 monitors and then some. [Video 2](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/91bba075-f649-43fb-80b7-6373da568f0e)
 
 As for now, this is the end of this journal.
