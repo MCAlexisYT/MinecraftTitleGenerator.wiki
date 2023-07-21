@@ -24,6 +24,11 @@ I went on the Discord server and contacted Ewan about the problem, tried what th
 I sent the video linked above to Ewan, and they rightfully pointed out the mistake that I made in which I installed it to my user folder and not the `scripts` folder. Then I did just that and ran the compiler script, and after it said `Compressing images...`, I received a wall of text that could fit multiple 1366x768 monitors and then some. [Video 2](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/91bba075-f649-43fb-80b7-6373da568f0e)
 
 ## Can't Even Use a Local Drive
-I thought to myself "Maybe modifying the plugin point to a local drive would help speed up testing?". So I did, and the results were... strange. Not only would the "generate text" button not work, it also broke the close button (as in "it doesn't work anymore"). 
+I thought to myself "Maybe modifying the plugin point to a local drive would help speed up testing?". So I did, and the results were... strange. Not only would the "generate text" button not work, it also broke the close button (as in "it doesn't work anymore").
+
+## The Broken Text File
+I had a text file named `lorem_ipsum.txt` in the `overlays` folder that was basically a "dummy file". It contained **nothing**. And yet, something as simple as an empty text document errored out the `compile.js` in a new and unexpected way.
+![image](https://github.com/MCAlexisYT/MinecraftTitleGenerator/assets/78766083/57ca7e43-2286-4e83-93d1-147617ca5028)
+The reason I had that file in the first place is that I wanted the `overlays` folder to exist, and empty folder can't exist on a GitHub repository for some reasons, and Ewan rightfully pointed out that the `overlays` folder isn't necessary.
 
 As for now, this is the end of this journal.
